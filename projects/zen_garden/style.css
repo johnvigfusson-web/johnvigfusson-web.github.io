@@ -87,7 +87,7 @@ h1{
 }
 
 h2{
-
+text-align:center;
 	background-color:#407088;
 }
 .listcolor{
@@ -95,11 +95,21 @@ h2{
 }
 
 .c{
-	display: flex;
-	align-items: center;
-	padding: 1rem;
-	gap: 2rem;
+	
+        display:grid;
+        grid-template-columns:repeat(6, 1fr);
+        gap: 2rem;
+        width:70vw;
+        margin:0 auto;
+        padding:0;
+        text-align:center;
+        list-style: none;
 	background-color: #f2f2f2;
+}
+.c li a, .c li img{
+       width: 75%;
+
+
 }
 .c1{
 	display:flex;
