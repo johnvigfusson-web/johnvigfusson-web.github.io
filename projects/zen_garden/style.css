@@ -78,7 +78,6 @@ background:#9fd3c7
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
     display: block;
-    position: absolute;
     padding: 5px;
 }
 
@@ -108,8 +107,6 @@ text-align:center;
 }
 .c li a, .c li img{
        width: 75%;
-
-
 }
 .c1{
 	display:flex;
@@ -158,3 +155,12 @@ text-align:center;
     text-align:center;
 }
 
+.card-list{
+
+
+}
+
+.card{
+
+
+}
