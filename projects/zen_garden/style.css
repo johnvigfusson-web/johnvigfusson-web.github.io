@@ -104,6 +104,8 @@ text-align:center;
         text-align:center;
         list-style: none;
 	background-color: #f2f2f2;
+
+
 }
 .c li a, .c li img{
        width: 75%;
@@ -171,3 +173,8 @@ aspect-ratio:4/3;
 object-fit:cover;
 }
 
+@media(max-width:890px){
+.c{    
+        grid-template-columns:repeat(3, 1fr);
+}
+}
