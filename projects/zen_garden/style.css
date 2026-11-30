@@ -114,7 +114,7 @@ text-align:center;
 	display:flex;
 	align-items:center;
 	justify-content:space-around;
-	padding: 1rem;
+	padding: 2rem;
 	list-style: none;
 	background-color: #f2f2f2;
 }
@@ -176,5 +176,11 @@ object-fit:cover;
 @media(max-width:890px){
 .c{    
         grid-template-columns:repeat(3, 1fr);
+}
+
+.c1 li{
+	padding-left:20px;
+	padding-right:20px;
+        position:
 }
 }
