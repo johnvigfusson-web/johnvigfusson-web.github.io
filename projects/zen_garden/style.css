@@ -78,6 +78,8 @@ background:#9fd3c7
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
     display: block;
+    position: absolute;
+    padding: 5px;
 }
 
 h1{
@@ -132,3 +134,17 @@ h2{
 	padding:0;
 	margin:0;
 }
+
+#branding img{
+	width:75vw;
+	padding:0;
+}
+.hero-image{
+    width:100vw;
+    padding:0;
+    margin:0;
+}
+.hero-text{
+    text-align:center;
+}
+
