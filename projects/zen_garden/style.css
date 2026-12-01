@@ -166,6 +166,10 @@ text-align:center;
     text-align: center;
 }
 
+.sizetwo{
+	width:400px;
+	height:200px;}
+
 .card img{
 width:70%;
 aspect-ratio:4/3;
@@ -182,4 +186,11 @@ aside{color:#ec729c;}
 .c1 li{
 	padding-right:2px;
 }
+}
+
+@media(max-width:600px){
+
+.sizetwo{
+	width:200px;
+	height:100px;}
 }
