@@ -171,6 +171,8 @@ aspect-ratio:4/3;
 object-fit:cover;
 }
 
+aside{color:#ec729c;}
+
 @media(max-width:890px){
 .c{    
         grid-template-columns:repeat(3, 1fr);
