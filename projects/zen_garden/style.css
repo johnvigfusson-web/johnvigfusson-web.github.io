@@ -162,7 +162,8 @@ text-align:center;
     grid-template-columns:repeat(3, 1fr);
     gap: 1rem;
     width:90vw;
-    margin:0 auto;
+    margin-left: auto;
+    margin-right: auto;
     padding:0;
     text-align: center;
 }
@@ -186,14 +187,13 @@ aside a{color:lemonchiffon;}
 @media(max-width:890px){
 .c{    
         grid-template-columns:repeat(3, 1fr);
+ margin-left:25px;
 }
 
 .c1 li{
 	padding-right:2px;
 }
 
-.cardlist{
-	margin-left:20px;}
 }
 
 @media(max-width:700px){
@@ -201,4 +201,8 @@ aside a{color:lemonchiffon;}
 .sizetwo{
 	width:150px;
 	height:75px;}
+
+.card-list{
+ grid-template-columns:repeat(2, 1fr);
+}
 }
