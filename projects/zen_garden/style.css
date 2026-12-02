@@ -191,6 +191,8 @@ aside a{color:#f96d00;}
 .c1 li{
 	padding-right:2px;
 }
+.card-list{
+	width:70vw;}
 }
 
 @media(max-width:700px){
