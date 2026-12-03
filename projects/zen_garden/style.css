@@ -209,3 +209,274 @@ aside a{color:lemonchiffon;}
 	width:95vw;
 }
 }
+
+
+
+animations
+
+.foreground-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+   pointer-events: none;
+   overflow: hidden;
+   }
+
+.flowercontainer {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.particle {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floating 4s linear;
+  }
+
+
+.particle1 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatinga 4s linear;
+  }
+
+
+.particle2 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingb 4s linear;
+  }
+
+.particle3 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingc 4s linear;
+  }
+  
+.particle4 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingd 4s linear;
+  }
+
+.particle5 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatinge 4s linear;
+  }
+
+.particle6 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingf 4s linear;
+  }
+
+.particle7 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingg 4s linear;
+  }
+  
+.particle8 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingh 4s linear;
+  }
+
+.particle9 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingi 4s linear;
+  }
+
+.particle10 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingj 4s linear;
+  }
+
+.particle11 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingk 4s linear;
+  }
+
+.particle12 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingl 4s linear;
+  }
+
+.particle13 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingm 4s linear;
+  }
+
+.particle14 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingn 4s linear;
+  }
+
+.particle15 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingo 4s linear;
+  }
+
+.particle16 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingp 4s linear;
+  }
+
+.particle17 {
+	width:15px;
+	height:7px;
+	background:#ffcbcb;
+border-radius: 50%;
+  position: absolute;
+  animation: floatingq 4s linear;
+  }
+
+
+
+
+
+
+  @keyframes floating{
+	  0%{ transform: translateY(0px) translateX(-20px);}
+	  100%{ transform: translateY(100vh) translateX(100vw);}
+  }
+
+ @keyframes floatinga{
+	  0%{ transform: translateY(50px) translateX(-20px);}
+	  100%{ transform: translateY(110vh) translateX(100vw);}
+  }
+
+@keyframes floatingb{
+	  0%{ transform: translateY(90px) translateX(-20px);}
+	  100%{ transform: translateY(120vh) translateX(100vw);}
+  }
+
+  @keyframes floatingc{
+	  0%{ transform: translateY(130px) translateX(-20px);}
+	  100%{ transform: translateY(130vh) translateX(100vw);}}
+
+	  @keyframes floatingd{
+	  0%{ transform: translateY(170px) translateX(-20px);}
+	  100%{ transform: translateY(140vh) translateX(100vw);}}
+@keyframes floatinge{
+	  0%{ transform: translateY(210px) translateX(-20px);}
+	  100%{ transform: translateY(150vh) translateX(100vw);}}
+
+	  @keyframes floatingf{
+	  0%{ transform: translateY(-20px) translateX(-20px);}
+	  100%{ transform: translateY(90vh) translateX(100vw);}}
+
+	 @keyframes floatingg{
+	  0%{ transform: translateY(-40px) translateX(-20px);}
+	  100%{ transform: translateY(80vh) translateX(100vw);}}
+
+	  @keyframes floatingh{
+	  0%{ transform: translateY(-80px) translateX(-20px);}
+	  100%{ transform: translateY(60vh) translateX(100vw);}}
+
+	  @keyframes floatingi{
+	  0%{ transform: translateY(-60px) translateX(-20px);}
+	  100%{ transform: translateY(70vh) translateX(100vw);}}
+
+	  @keyframes floatingj{
+	  0%{ transform: translateY(-100px) translateX(-20px);}
+	  100%{ transform: translateY(50vh) translateX(100vw);}}
+
+	  @keyframes floatingk{
+	  0%{ transform: translateY(-140px) translateX(-20px);}
+	  100%{ transform: translateY(30vh) translateX(100vw);}}
+
+	  @keyframes floatingl{
+	  0%{ transform: translateY(-120px) translateX(-20px);}
+	  100%{ transform: translateY(40vh) translateX(100vw);}}
+
+	  @keyframes floatingm{
+	  0%{ transform: translateY(-160px) translateX(-20px);}
+	  100%{ transform: translateY(20vh) translateX(100vw);}}
+
+
+@keyframes floatingn{
+0%{ transform: translateY(250px) translateX(-20px);}
+100%{ transform: translateY(160vh) translateX(100vw);}}
+
+
+@keyframes floatingo{
+0%{ transform: translateY(290px) translateX(-20px);}
+100%{ transform: translateY(170vh) translateX(100vw);}}
+
+
+@keyframes floatingp{
+0%{ transform: translateY(330px) translateX(-20px);}
+100%{ transform: translateY(180vh) translateX(100vw);}}
+
+
+@keyframes floatingq{
+0%{ transform: translateY(370px) translateX(-20px);}
+100%{ transform: translateY(190vh) translateX(100vw);}}
+
+
